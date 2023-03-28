@@ -15,4 +15,5 @@ Once you click the link, you will have this image in your web browser or the Dis
 ![image](https://user-images.githubusercontent.com/41489330/228257641-3190a223-bb21-44ad-bf38-693a709337b5.png)
 
 ### Add the bot
-Add the bot [here](https://discord.com/api/oauth2/authorize?client_id=1067270777679904841&permissions=537126976&scope=bot%20applications.commands)
+Add the bot <a href="https://discord.com/api/oauth2/authorize?client_id=1067270777679904841&permissions=537126976&scope=bot%20applications.commands" target="_blank">here</a>
+ [here](https://discord.com/api/oauth2/authorize?client_id=1067270777679904841&permissions=537126976&scope=bot%20applications.commands)
