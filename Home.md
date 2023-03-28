@@ -16,3 +16,5 @@ Once you click the link, you will have this image in your web browser or the Dis
 
 ### Add the bot
 Add the bot <a href="https://discord.com/api/oauth2/authorize?client_id=1067270777679904841&permissions=537126976&scope=bot%20applications.commands" target="_blank">here</a>
+
+[here](https://discord.com/api/oauth2/authorize?client_id=1067270777679904841&permissions=537126976&scope=bot%20applications.commands){:target="_blank"}
