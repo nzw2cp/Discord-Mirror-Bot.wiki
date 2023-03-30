@@ -22,7 +22,8 @@ With the bot now in your server, you need to give it the [Mirror] rank. Navigate
 ![image](https://user-images.githubusercontent.com/41489330/228274381-709265de-4a48-442f-97a0-a388bbd457dd.png)
 
 on the right side, you will see the bot. Right-click it, hover over roles in the new menu, and click on [Mirror].
-![image](https://user-images.githubusercontent.com/41489330/228278880-2cfe9381-96c6-45fd-be2c-7bbe1d4b9c61.png)
+
+![image psd(1)](https://user-images.githubusercontent.com/41489330/228942833-44961eb7-1add-4153-80f2-49ed38a4002b.png)
 
 
 
