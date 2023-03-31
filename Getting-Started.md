@@ -1,6 +1,3 @@
-
-> Welcome to the CAP-Discord-Sever wiki! This will guide you through deploying and using the [Discord addition to improve security].
-
 ## What is discord and why should you use it?
 Discord is a multi-use chat program that has grown from being used by a few scattered groups to being used by individuals, clubs, and schools because of its ease of use, moderation controls, and security. But if you have cadets and parents, who haven't gone through the background checks that a senior member would, then serious privacy and safety issues arise. This bot solves this and multiple other issues including: 
 
