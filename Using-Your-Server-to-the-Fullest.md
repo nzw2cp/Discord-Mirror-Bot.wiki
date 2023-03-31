@@ -5,7 +5,7 @@ Inviting users is as easy as sharing a link.
 + Click invite people,
 + and share the link.
 
-If you want the link to never expire, expire after a certain amount of time, or expire after a certain number of uses; press the blue <!-- `#0797e0` --> Edit invite link button and change things how you want them.
+If you want the link to never expire, expire after a certain amount of time, or expire after a certain number of uses; press the blue <!-- `#0797e0` --> `Edit invite link` button and change things how you want them.
 
 ## In-processing
 
@@ -19,8 +19,20 @@ Once a person has been authorized, delete the introduction message so that peopl
 
 ## Server Moderation
 
-#deleting messages
+### deleting messages
+On a computer, you can delete a message by:
++ hovering over the message,
++ Clicking the 3 dots button,
++ Clicking the red `Delete Message` button,
++ and clicking the red `Delete` button.
 
-#
+On a phone, you can delete a message by:
++ pressing and holding on the message,
++ pressing the `Delete Message` button,
++ and pressing the blue `Yes` button.
+
+### Timeout
+
+### Kick or Ban
 
 ## Commands
