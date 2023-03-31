@@ -19,7 +19,7 @@ This will help tackle many of the problems with email by providing quick and eas
 
 + Once you click the link, you will have this image in your web browser or the Discord app. Here, you'll need to enter your server name and you can upload a photo, but if you would like, you can upload your photo later. I recommend using your `squadron name` and `squadron patch design`. 
 
-![image](https://user-images.githubusercontent.com/41489330/228257641-3190a223-bb21-44ad-bf38-693a709337b5.png)
+![image](https://user-images.githubusercontent.com/41489330/229224293-1ec5dcb6-a2fa-429c-9c04-06d291c4865c.png)
 
 ### Add the bot
 + Add the bot [here](https://discord.com/api/oauth2/authorize?client_id=1067270777679904841&permissions=537126976&scope=bot%20applications.commands). Press continue, then authorize.
