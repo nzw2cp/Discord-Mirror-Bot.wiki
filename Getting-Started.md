@@ -1,4 +1,4 @@
-## What is discord and why should you use it?
+# What is discord and why should you use it?
 Discord is a multi-use chat program that has grown from being used by a few scattered groups to being used by individuals, clubs, and schools because of its ease of use, moderation controls, and security. But if you have cadets and parents, who haven't gone through the background checks that a senior member would, then serious privacy and safety issues arise. This bot solves this and multiple other issues including: 
 
 + Mirroring all announcements from the cadet side to the parent side,
@@ -9,7 +9,7 @@ Discord is a multi-use chat program that has grown from being used by a few scat
 
 This will help tackle many of the problems with email by providing quick and easy updates on activities 
 
-## Deploy
+# Deploy
 + If you haven't already, you'll need to [login](https://discord.com/login) or [register](https://discord.com/register) here: [discord.com/login](https://discord.com/login) or [discord.com/register](https://discord.com/register)
 
 ### Make the server
