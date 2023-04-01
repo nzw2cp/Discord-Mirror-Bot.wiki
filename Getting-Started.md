@@ -1,10 +1,11 @@
 ## What is discord and why should you use it?
 Discord is a multi-use chat program that has grown from being used by a few scattered groups to being used by individuals, clubs, and schools because of its ease of use, moderation controls, and security. But if you have cadets and parents, who haven't gone through the background checks that a senior member would, then serious privacy and safety issues arise. This bot solves this and multiple other issues including: 
 
-+ copying all announcements from the cadet side to the parent side,
-+ copying announcements to prospective cadets and prospective senior members through DMs,
-+ copying announcements from another server to your own if you have subscribed,
-+ with more features on the way.
++ Mirroring all announcements from the cadet side to the parent side,
++ Mirroring announcements to prospective cadets and prospective senior members through DMs,
++ Mirroring announcements from another server to your own if you have subscribed,
++ Mirroring your announcements to servers subscribed to you,
++ and with more features on the way.
 
 This will help tackle many of the problems with email by providing quick and easy updates on activities 
 
