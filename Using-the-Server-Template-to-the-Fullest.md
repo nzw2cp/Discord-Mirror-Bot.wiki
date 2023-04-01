@@ -33,4 +33,15 @@ On a phone, you can delete a message by:
 
 ### Timeout
 
+> If a couple of people are getting rowdy and need some time to cool down timeout is a great solution. It will temporarily make them unable to message without removing them from the server. <!-- can they see messages? -->
+
+
+
 ### Kick or Ban
+
+
+
+
+
+
+
