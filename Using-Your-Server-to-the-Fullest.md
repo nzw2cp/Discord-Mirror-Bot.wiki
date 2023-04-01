@@ -27,12 +27,10 @@ On a computer, you can delete a message by:
 + and clicking the red `Delete` button.
 
 On a phone, you can delete a message by:
-+ pressing and holding on the message,
++ pressing and holding on to the message,
 + pressing the `Delete Message` button,
 + and pressing the blue `Yes` button.
 
 ### Timeout
 
 ### Kick or Ban
-
-## Commands
