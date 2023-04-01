@@ -17,6 +17,8 @@
 
 # Manuals
 
+> Guides on using the bot and server template provided in [Getting Started](https://github.com/nzw2cp/CAP-Discord-Sever/wiki/Getting-Started).
+
 + [Using the Mirror Bot to the Fullest](https://github.com/nzw2cp/CAP-Discord-Sever/wiki/Using-the-Mirror-Bot-to-the-Fullest)
 
 + [Using the Server Template to the Fullest](https://github.com/nzw2cp/CAP-Discord-Sever/wiki/Using-the-Server-Template-to-the-Fullest)
