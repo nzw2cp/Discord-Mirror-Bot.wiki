@@ -19,3 +19,8 @@
 
 `/myid`
 
+## subscribers
+> Used to show all servers opted into your servers announcements.
+
+`/subscribers`
+
