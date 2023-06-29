@@ -30,7 +30,7 @@ This will help tackle many of the problems with email by providing quick and eas
 
 ![image psd(1)](https://user-images.githubusercontent.com/41489330/228942833-44961eb7-1add-4153-80f2-49ed38a4002b.png)
 
-#
+###
 
 Now anything you post in your announcements channel under the information category will be mirrored to the announcements channel under the parents category.
 
