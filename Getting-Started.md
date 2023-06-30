@@ -10,16 +10,20 @@ Discord is a multi-use chat program that has grown from being used by a few scat
 This will help tackle many of the problems with email by providing quick and easy updates on activities 
 
 # Deploy
+- [Make the Server](#Make-The-Server)
+- [Add the Bot](#Add-The-Bot)
+- [Test the Bot](#Test-The-Bot)
+
+### Make the Server
 + If you haven't already, you'll need to [login](https://discord.com/login) or [register](https://discord.com/register) here: [discord.com/login](https://discord.com/login) or [discord.com/register](https://discord.com/register)
 
-### Make the server
 + Now that you've logged in let's make a server. The Discord [Mirror] bot works best with this server template: [discord.new/cpHKFy5xzXfM](https://discord.new/cpHKFy5xzXfM) 
 
 + Once you click the link, you will have this image in your web browser or the Discord app. Here, you'll need to enter your server name and you can upload a photo, but if you would like, you can upload your photo later. I recommend using your `squadron name` and `squadron patch design`. 
 
 ![image](https://user-images.githubusercontent.com/41489330/229224293-1ec5dcb6-a2fa-429c-9c04-06d291c4865c.png)
 
-### Add the bot
+### Add the Bot
 + Add the bot [here](https://discord.com/api/oauth2/authorize?client_id=1067270777679904841&permissions=537126976&scope=bot%20applications.commands). Press continue, then authorize.
 
 + With the bot now in your server, you need to give it the [Mirror] rank. Navigate to the inprocessing channel and open the member list by clicking on the button at the top of the window.
@@ -30,9 +34,10 @@ This will help tackle many of the problems with email by providing quick and eas
 
 ![image psd(1)](https://user-images.githubusercontent.com/41489330/228942833-44961eb7-1add-4153-80f2-49ed38a4002b.png)
 
-###
+### Test the Bot
++ Post a message in the announcements channel under the INFORMATION category. In the next three seconds, it will appear in the announcements channel under the PARENTS category.
 
-Now anything you post in your announcements channel under the information category will be mirrored to the announcements channel under the parents category.
+Any changes made to the original post will be mirrored to the second for up to three days. Following this, you will need to make changes to the message directly.
 
 
 
