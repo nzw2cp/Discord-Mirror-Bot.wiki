@@ -39,7 +39,11 @@ This will help tackle many of the problems with email by providing quick and eas
 
 Any changes made to the original post will be mirrored to the second for up to three days. Following this, you will need to make changes to the message directly.
 
+## Next
 
+[Using the Mirror Bot to the Fullest.](https://github.com/nzw2cp/CAP-Discord-Sever/wiki/Using-the-Mirror-Bot-to-the-Fullest)
+
+[Using the Server Template to the Fullest.](https://github.com/nzw2cp/CAP-Discord-Sever/wiki/Using-the-Server-Template-to-the-Fullest)
 
 
 
