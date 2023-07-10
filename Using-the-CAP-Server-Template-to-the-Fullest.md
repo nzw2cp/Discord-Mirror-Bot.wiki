@@ -5,6 +5,8 @@ Inviting users is as easy as sharing a link.
 + Click invite people,
 + and share the link.
 
+![invite](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3JpYm81bjU2a2Z2bTE4cHBuYnJndzZkd3lvMHRqeWh1d2Z4ZTFqMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nP4RnYmrhR7pBRCJSI/giphy.gif)
+
 If you want the link to never expire, expire after a certain amount of time, or after a certain number of uses; press the blue <!-- `#0797e0` --> `Edit invite link` button and change things how you want them.
 
 ## In-processing
