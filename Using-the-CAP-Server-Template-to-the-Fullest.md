@@ -17,16 +17,16 @@ For security, the server template as seen in [Getting Started](https://github.co
 
 + Once the user has typed their name and rank apply their nickname accordingly,
 
-![Rename](https://im.ezgif.com/tmp/ezgif-1-e66dda4486.gif)
+![Rename](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmM5ZWk5dWR5NjcwOW8zcmdoN2NrcWI3djQyNDd3ejhrZGxreWJvMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3NlSfOZXnpNoEskYyc/giphy.gif)
 
 + After giving the new user a nickname give them their appropriate rank or ranks. 
 
 > When giving ranks to people, give all applicable ranks. If you are authorizing the first sergeant, they would get the Cadet, Cadet Cadre, and First Sergeant ranks. This is for permissions in the server. Cadet Cadre can see and use the staff chat channel but not post in the announcements channel; The first sergeant can post in the announcements channel.
 
-![Add Rank](https://im.ezgif.com/tmp/ezgif-1-77ed10a39d.gif)
+![Add Rank](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYm9rNHJlZ2syM3dlOGkyN2V4MGJ5dmdwejNnNm5zNzdxaHk4aTJ6MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ii1TwHJE99oN0UFpJ9/giphy.gif)
 
 + Once a person has been authorized, delete the introduction message.
 
 > This will make it impossible for people just coming into the server to see their unique Discord identifiers which could be considered PII (Personally Identifiable Information). _More on deleting messages in the next section._
 
-![Add Rank](https://im.ezgif.com/tmp/ezgif-1-17018aacd7.gif)
+![delete message](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm9xaTB1djR1Z2RlNXUzZGM4NHc3NG1yOXA2d2o3cGUwdHA0YjIzbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QKPZcUtPOWrsDiBdCx/giphy.gif)
