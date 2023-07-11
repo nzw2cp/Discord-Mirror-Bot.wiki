@@ -17,9 +17,11 @@ This will help tackle many of the problems with email by providing quick and eas
 ### Make the Server
 + If you haven't already, you'll need to [login](https://discord.com/login) or [register](https://discord.com/register) here: [discord.com/login](https://discord.com/login) or [discord.com/register](https://discord.com/register)
 
-+ Now that you've logged in let's make a server. The Discord Mirror bot works best with this server template: [discord.new/cpHKFy5xzXfM](https://discord.new/cpHKFy5xzXfM) 
++ Now that you've logged in let's make a server. The Discord Mirror bot works best with [this basic server template](https://discord.new/GUjSt3Bb4mn3) unless your organization has a custom template as seen below.
 
-+ Once you click the link, you will have this image in your web browser or the Discord app. Here, you'll need to enter your server name and you can upload a photo, but if you would like, you can upload your photo later. I recommend using your `squadron name` and `squadron patch design`. 
+> If you would like a server template specifically made for your organization contact me at nzw2cp@gmail.com. The following organization-specific templates are as follows: [Civil Air Patrol](https://discord.new/cpHKFy5xzXfM). Any new organization templates will be added here.
+
++ Once you click the link, you will have this image in your web browser or the Discord app. Here, you'll need to enter your server name and you can upload a photo, but if you would like, you can upload your photo later. I recommend using your `unit name` and `unit logo`. 
 
 ![image](https://user-images.githubusercontent.com/41489330/229224293-1ec5dcb6-a2fa-429c-9c04-06d291c4865c.png)
 
