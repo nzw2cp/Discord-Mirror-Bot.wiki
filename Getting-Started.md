@@ -17,7 +17,7 @@ This will help tackle many of the problems with email by providing quick and eas
 ### Make the Server
 + If you haven't already, you'll need to [login](https://discord.com/login) or [register](https://discord.com/register) here: [discord.com/login](https://discord.com/login) or [discord.com/register](https://discord.com/register)
 
-+ Now that you've logged in let's make a server. The Discord [Mirror] bot works best with this server template: [discord.new/cpHKFy5xzXfM](https://discord.new/cpHKFy5xzXfM) 
++ Now that you've logged in let's make a server. The Discord Mirror bot works best with this server template: [discord.new/cpHKFy5xzXfM](https://discord.new/cpHKFy5xzXfM) 
 
 + Once you click the link, you will have this image in your web browser or the Discord app. Here, you'll need to enter your server name and you can upload a photo, but if you would like, you can upload your photo later. I recommend using your `squadron name` and `squadron patch design`. 
 
