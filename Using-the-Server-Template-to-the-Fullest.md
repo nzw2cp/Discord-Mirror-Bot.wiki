@@ -30,3 +30,25 @@ For security, the server template as seen in [Getting Started](https://github.co
 > This will make it impossible for people just coming into the server to see their unique Discord identifiers which could be considered PII (Personally Identifiable Information). _More on deleting messages in the next section._
 
 ![delete message](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm9xaTB1djR1Z2RlNXUzZGM4NHc3NG1yOXA2d2o3cGUwdHA0YjIzbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QKPZcUtPOWrsDiBdCx/giphy.gif)
+
+## Roles and Permissions
+
+![image](https://github.com/nzw2cp/Discord-Mirror-Bot/assets/41489330/9d325c19-1774-48b7-a546-c6fbf51ddabc)
+
+> The commander roles are the highest form of leadership role. While the leader roles (Youth Leader and Adult Members) are very limited, the Commander roles have a lot more permissions and should be given with care.
+
+> The same is true for the IT Officer role. This role should only be given to an adult member as with this role a person can make sweeping changes to the server.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
