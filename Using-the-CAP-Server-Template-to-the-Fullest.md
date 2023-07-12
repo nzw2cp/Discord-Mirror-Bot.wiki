@@ -2,7 +2,7 @@
 
 Inviting users is as easy as sharing a link.
 + Click your server's name on the left bar at the top,
-+ Click invite people,
++ Click Invite People,
 + and share the link.
 
 ![invite](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3JpYm81bjU2a2Z2bTE4cHBuYnJndzZkd3lvMHRqeWh1d2Z4ZTFqMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nP4RnYmrhR7pBRCJSI/giphy.gif)
