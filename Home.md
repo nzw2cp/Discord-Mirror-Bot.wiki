@@ -7,6 +7,10 @@
 + Mirroring your announcements to servers subscribed to you,
 + and with more features on the way.
 
+![image](https://github.com/nzw2cp/Discord-Mirror-Bot/assets/41489330/535b8ae5-320d-4eb7-a7e2-10fd52ff3612)
+
+![image](https://github.com/nzw2cp/Discord-Mirror-Bot/assets/41489330/bcf078c5-2126-477b-b0fb-ea5ca3625917)
+
 # Getting Started
 
 > If you're new to discord, this will give you the tools you need to start and manage your server.
