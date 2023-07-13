@@ -41,13 +41,21 @@ This will help tackle many of the problems with email by providing quick and eas
 
 Any changes made to the original post will be mirrored to the second for up to three days. Following this, you will need to make changes to the message directly.
 
+# Inviting New Users
+
+Inviting users is as easy as sharing a link.
++ Click your server's name on the left bar at the top,
++ Click Invite People,
++ and share the link.
+
+![invite](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3JpYm81bjU2a2Z2bTE4cHBuYnJndzZkd3lvMHRqeWh1d2Z4ZTFqMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nP4RnYmrhR7pBRCJSI/giphy.gif)
+
+If you want the link to never expire, expire after a certain amount of time, or after a certain number of uses; press the blue <!-- `#0797e0` --> `Edit invite link` button and change things how you want them.
+
 ## Next
 
 [Using the Mirror Bot to the Fullest.](https://github.com/nzw2cp/CAP-Discord-Sever/wiki/Using-the-Mirror-Bot-to-the-Fullest)
 
 [Using the Server Template to the Fullest.](https://github.com/nzw2cp/CAP-Discord-Sever/wiki/Using-the-Server-Template-to-the-Fullest)
 
-
-
-
-
+[Server Moderation](https://github.com/nzw2cp/CAP-Discord-Sever/wiki/Server-Moderation)
