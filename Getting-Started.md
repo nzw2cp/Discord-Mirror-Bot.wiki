@@ -52,7 +52,7 @@ Inviting users is as easy as sharing a link.
 
 If you want the link to never expire, expire after a certain amount of time, or after a certain number of uses; press the blue <!-- `#0797e0` --> `Edit invite link` button and change things how you want them.
 
-## Next
+# Next
 
 [Using the Mirror Bot to the Fullest.](https://github.com/nzw2cp/CAP-Discord-Sever/wiki/Using-the-Mirror-Bot-to-the-Fullest)
 
