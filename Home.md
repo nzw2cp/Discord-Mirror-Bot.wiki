@@ -27,7 +27,9 @@
 
 + [Using the Server Template to the Fullest](https://github.com/nzw2cp/CAP-Discord-Sever/wiki/Using-the-Server-Template-to-the-Fullest)
 
+# Customer support
 
+If you have any problems with or features you would like to see in the project please send them to support@nathanz.com.
 
 
 
