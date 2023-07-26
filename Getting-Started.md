@@ -19,7 +19,9 @@ This will help tackle many of the problems with email by providing quick and eas
 
 + Now that you've logged in let's make a server. The Discord Mirror bot works best with [this basic server template](https://discord.new/GUjSt3Bb4mn3) unless your organization has a custom template as seen below.
 
-> If you would like a server template specifically made for your organization contact me at support@nathanz.com. The following organization-specific templates are as follows: [Civil Air Patrol](https://discord.new/mrqJxWzxksys). Any new organization templates will be added here.
+> If you would like a server template specifically made for your organization contact me at support@nathanz.com. The following organization-specific templates are as follows: [Civil Air Patrol](https://discord.new/mrqJxWzxksys). 
+
+> Any new organization templates will be added above.
 
 + Once you click the link, you will have this image in your web browser or the Discord app. Here, you'll need to enter your server name and you can upload a photo, but if you would like, you can upload your photo later. I recommend using your `unit name` and `unit logo`. 
 
